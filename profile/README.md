@@ -1,4 +1,4 @@
-<a href="https://beardless.io/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=banner"><img src="banner.png" alt="beardless. we advise. the factory ships." width="100%"></a>
+<a href="https://beardless.io/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=banner"><img src="https://raw.githubusercontent.com/beardlesshq/.github/main/profile/banner.png" alt="beardless. we advise. the factory ships." width="100%"></a>
 
 technology advisory and dark factory in stockholm. senior advice for teams that build, and a lights-out line of agents that ships our own ventures.
 
