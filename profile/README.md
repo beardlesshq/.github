@@ -1,12 +1,15 @@
-<img src="https://beardless.io/brand/beardless-wordmark-dark.svg#gh-dark-mode-only" alt="beardless." height="40">
-<img src="https://beardless.io/brand/beardless-wordmark-light.svg#gh-light-mode-only" alt="beardless." height="40">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://beardless.io/brand/beardless-wordmark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://beardless.io/brand/beardless-wordmark-light.svg">
+  <img alt="beardless." src="https://beardless.io/brand/beardless-wordmark-light.svg" height="32">
+</picture>
 
-technology advisory and dark factory, stockholm.
+**we advise. the factory ships.**
 
-we advise. the factory ships. senior advice for teams that build, and a lights-out line of agents that ships our own ventures.
+technology advisory and dark factory in stockholm. senior advice for teams that build, and a lights-out line of agents that ships our own ventures.
 
-**off the line**
-
-- [backlap](https://backlap.com/?utm_source=github&utm_medium=referral&utm_campaign=ventures): racing telemetry · live, beta
+| off the line | | |
+|---|---|---|
+| [backlap](https://backlap.com/?utm_source=github&utm_medium=referral&utm_campaign=ventures) | racing telemetry | live · beta |
 
 [beardless.io](https://beardless.io) · [hello@beardless.io](mailto:hello@beardless.io)
